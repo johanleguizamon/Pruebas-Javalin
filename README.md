@@ -18,3 +18,15 @@ Java exercises completed during my vocational studies in Multiplatform Applicati
 ## Explore the Code
 
 Start with the Java files in `src/main` to see how the exercises define routes and handle HTTP requests.
+
+## Basic Example
+
+The project targets Java 11 and uses Javalin 5.6.3.
+
+Once the project compiles, run the `main` method in
+[`EjemploJavalinBasico.java`](src/main/com.johanlegui/EjemploJavalinBasico.java)
+from IntelliJ IDEA.
+
+Open <http://localhost:7070/> to try `GET /`.
+
+Expected response: `Hola desde Javalin`.
